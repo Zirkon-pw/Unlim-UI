@@ -1,0 +1,23 @@
+import { Meta, Canvas, Controls, Primary } from '@storybook/blocks';
+import * as ButtonStories from './Button.stories.tsx';
+
+<Meta of={ButtonStories} />
+
+# Button
+
+Кнопка-квадрат 48x48, построенная на базе `BaseComponent`. Наследует все возможности полиморфизма и управления состояниями.
+
+### Стили
+- **Hover**: Инверсия цветов и эффект "подъема" с тенью.
+- **Active**: Прижатие кнопки.
+- **Disabled**: Обесцвечивание и блокировка курсора.
+
+<Primary />
+
+## Свойства
+<Controls />
+
+## Примеры
+
+### Заблокированная
+<Canvas of={ButtonStories.Disabled} />
